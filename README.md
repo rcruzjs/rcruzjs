@@ -29,6 +29,11 @@ Here are some ideas to get you started:
 
 ### 🚀 Projetos de Destaque
 
+#### 🗣️ [NLP → SQL com LLM local](https://github.com/rcruzjs/nlp-sql)
+Perguntas em português viram SQL no PostgreSQL com um LLM rodando localmente na GPU, sem API paga e sem os dados saírem da máquina.
+* **Highlights:** SQL gerado em 1 a 2 s (Qwen3-4B), 4 camadas de segurança testadas (sqlglot, usuário read-only, timeout, rate limit), CI com pytest.
+* **Tech Stack:** Python, FastAPI, PostgreSQL, Docker, LLM local (llama-swap/Ollama).
+
 #### 🤖 Arquitetura RAG & Multi-Agents (LangGraph)
 Desenvolvimento e orquestração de **Agentes de IA** e sistemas de RAG híbrido com suporte a múltiplos agentes, ReAct loops e avaliação automatizada de saídas em LLMs.
 * **Tech Stack:** Python, LangGraph, Docker, Redis, RAG, Streamlit, APIs LLM.
